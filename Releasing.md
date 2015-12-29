@@ -2,7 +2,7 @@ Versioning scheme is [SemVer](http://semver.org/) (Semantic Versioning).
 
 - make sure tests are ok
 - update the `CHANGELOG.md`
-- update version in `setup.py`
+- update version in `__init__.py`
 - commit these things
 - git tag with the current version
 - push the commits + tags
