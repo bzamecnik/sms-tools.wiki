@@ -1,3 +1,5 @@
+Versioning scheme is [SemVer](http://semver.org/) (Semantic Versioning).
+
 - make sure tests are ok
 - update the `CHANGELOG.md`
 - update version in `setup.py`
